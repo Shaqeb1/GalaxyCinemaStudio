@@ -1,0 +1,25 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.CAMERA"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" android:maxSdkVersion="34"/>
+  <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+  <uses-feature android:name="android.hardware.camera" android:required="false"/>
+  <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+  <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+  <application android:label="@string/app_name" android:allowBackup="false" android:dataExtractionRules="@xml/no_backup"
+      android:theme="@style/CinemaNight" android:usesCleartextTraffic="false"
+      android:icon="@drawable/ic_lens" android:supportsRtl="true">
+    <service android:name=".RenderService" android:exported="false" android:foregroundServiceType="mediaProcessing|dataSync"/>
+    <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.media"
+        android:exported="false" android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/share_paths"/>
+    </provider>
+    <activity android:name=".MainActivity" android:exported="true">
+       <intent-filter>
+         <action android:name="android.intent.action.MAIN"/>
+         <category android:name="android.intent.category.LAUNCHER"/>
+       </intent-filter>
+    </activity>
+  </application>
+</manifest>

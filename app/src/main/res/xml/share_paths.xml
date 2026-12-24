@@ -1,0 +1,6 @@
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path name="studio" path="Movies/Probes/Studio/" />
+    <external-files-path name="cinema" path="Movies/Probes/Gpu/" />
+    <files-path name="studio_local" path="Probes/Studio/" />
+    <files-path name="cinema_local" path="Probes/Gpu/" />
+</paths>

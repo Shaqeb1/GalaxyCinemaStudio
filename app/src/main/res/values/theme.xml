@@ -1,0 +1,10 @@
+<resources>
+    <style name="CinemaNight" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0D0D0C</item>
+        <item name="android:windowSplashScreenBackground">#0D0D0C</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_lens</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">#FFBE54</item>
+    </style>
+</resources>
